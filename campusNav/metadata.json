@@ -1,0 +1,7 @@
+{
+  "name": "CampusNav",
+  "description": "Campus visitor navigation with a multi-floor map, accessible routes, 3D buildings and campus tour previews.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
